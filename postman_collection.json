@@ -1,0 +1,43 @@
+{
+  "info": {
+    "name": "DE-LIMA // DEV Blog API",
+    "schema": "https://getpostman.com"
+  },
+  "item": [
+    {
+      "name": "Auth - Register",
+      "request": {
+        "method": "POST",
+        "url": "http://localhost:5000/api/auth/register"
+      }
+    },
+    {
+      "name": "Auth - Login",
+      "request": {
+        "method": "POST",
+        "url": "http://localhost:5000/api/auth/login"
+      }
+    },
+    {
+      "name": "Posts - List",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:5000/api/posts?page=1&limit=6"
+      }
+    },
+    {
+      "name": "Posts - Toggle Like",
+      "request": {
+        "method": "POST",
+        "url": "http://localhost:5000/api/posts/1/like"
+      }
+    },
+    {
+      "name": "Admin - Overview",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:5000/api/admin/overview"
+      }
+    }
+  ]
+}
