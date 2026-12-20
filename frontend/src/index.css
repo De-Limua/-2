@@ -1,0 +1,39 @@
+@import url('https://googleapis.com');
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+.font-jp-title { font-family: 'Cinzel', 'Noto Serif JP', serif; }
+.font-jp-serif { font-family: 'Noto Serif JP', Georgia, serif; }
+
+.bg-seigaiha-light {
+  background-color: #f4f1ea;
+  background-image: radial-gradient(circle at 100% 150%, #f4f1ea 24%, #e5dfd3 25%, #e5dfd3 28%, #f4f1ea 29%, #f4f1ea 36%, #e5dfd3 36%, #e5dfd3 40%, transparent 40%),
+    radial-gradient(circle at 0 150%, #f4f1ea 24%, #e5dfd3 25%, #e5dfd3 28%, #f4f1ea 29%, #f4f1ea 36%, #e5dfd3 36%, #e5dfd3 40%, transparent 40%),
+    radial-gradient(circle at 50% 100%, #e5dfd3 10%, #f4f1ea 11%, #f4f1ea 23%, #e5dfd3 24%, #e5dfd3 30%, #f4f1ea 31%, #f4f1ea 43%, #e5dfd3 44%, #e5dfd3 50%, #f4f1ea 51%, #f4f1ea 63%, #e5dfd3 64%, #e5dfd3 71%, transparent 71%);
+  background-size: 56px 28px;
+}
+
+.bg-seigaiha-dark {
+  background-color: #0a0a0b;
+  background-image: radial-gradient(circle at 100% 150%, #0a0a0b 24%, #151519 25%, #151519 28%, #0a0a0b 29%, #0a0a0b 36%, #151519 36%, #151519 40%, transparent 40%),
+    radial-gradient(circle at 0 150%, #0a0a0b 24%, #151519 25%, #151519 28%, #0a0a0b 29%, #0a0a0b 36%, #151519 36%, #151519 40%, transparent 40%),
+    radial-gradient(circle at 50% 100%, #151519 10%, #0a0a0b 11%, #0a0a0b 23%, #151519 24%, #151519 30%, #0a0a0b 31%, #0a0a0b 43%, #151519 44%, #151519 50%, #0a0a0b 51%, #0a0a0b 63%, #151519 64%, #151519 71%, transparent 71%);
+  background-size: 56px 28px;
+}
+
+@keyframes sakura-drift {
+  0% { transform: translateY(-8vh) translateX(0) rotate(0deg); opacity: 0; }
+  15% { opacity: 0.6; }
+  85% { opacity: 0.5; }
+  100% { transform: translateY(105vh) translateX(110px) rotate(320deg); opacity: 0; }
+}
+
+.sakura-petal {
+  position: fixed;
+  top: -5%;
+  pointer-events: none;
+  z-index: 30;
+  background: radial-gradient(circle at 30% 30%, #fecdd3, #be123c);
+  border-radius: 150% 0 150% 0;
+  animation: sakura-drift linear infinite;
+}
